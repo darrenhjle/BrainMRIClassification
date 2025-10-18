@@ -1,0 +1,2 @@
+model,best_lr,best_batch_size,best_dropout,best_weight_decay,sched_patience,es_patience,best_factor,epochs_trained,best_test_loss,best_test_acc
+resnet34,0.0001,32,0.5,0.0001,3,5,0.5,16,0.14656574164771222,0.9545454545454546
